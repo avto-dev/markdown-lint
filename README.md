@@ -11,9 +11,9 @@
 [![Issues][badge_issues]][link_issues]
 [![License][badge_license]][link_license]
 
-This repository contains source files of docker image (and [github action][github_actions_doc]) for markdown files linting. Additionally we provides setting _(rules)_ for the most useful cases, like changelog file linting.
+This repository contains source files of docker image (and [github action][github_actions_doc]) for markdown files linting. Additionally we provide setting _(rules)_ for the most useful cases, like changelog file linting.
 
-All docker images always can be found on **[this page][link_hub_tags]**.
+All docker images can be found on **[this page][link_hub_tags]**.
 
 ## Usage
 
@@ -24,7 +24,7 @@ This image contains [markdownlint-cli][markdownlint-cli] (node-js) and:
 
 > Major image tag can be updated in any time, but all changes will be backwards compatible.
 
-`markdownlint-cli` supports next options (more details can be found [on project page][markdownlint-cli]):
+`markdownlint-cli` supports the following options (more details can be found [on project page][markdownlint-cli]):
 
 ```bash
 Usage: markdownlint [options] <files|directories|globs>
@@ -85,7 +85,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: Check out code
-      uses: actions/checkout@v2
+      uses: actions/checkout@v5
 
     - name: Lint changelog file
       uses: docker://avtodev/markdown-lint:v1 # fastest way
